@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T21:32:20Z",
+  "generated_at": "2026-11-30T22:43:46Z",
   "method_version": "1.0",
   "cities": [
     {
@@ -2861,10 +2861,10 @@
       "lon": -81.3792,
       "slug": "orlando-fl",
       "state_slug": "florida",
-      "score": 63,
+      "score": 62,
       "solar_score": 61,
       "seasonal_score": 100,
-      "hazard_resilience_score": 16,
+      "hazard_resilience_score": 12,
       "affordability_score": 87,
       "annual_solar_kwh_10kw": 14854,
       "monthly_solar_kwh_10kw": [
@@ -2883,7 +2883,7 @@
       ],
       "winter_to_average_ratio": 0.827,
       "electricity_rate_cents_kwh": 15,
-      "fema_disasters_20yr": 20,
+      "fema_disasters_20yr": 21,
       "data_status": "refreshed from available public sources",
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",

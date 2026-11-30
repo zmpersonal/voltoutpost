@@ -74,7 +74,7 @@ rank,city,state,state_abbr,county,score,solar_score,seasonal_score,hazard_resili
 73,New Orleans,Louisiana,LA,Orleans Parish,64,71,100,0,96,15695,0.827,13,29,refreshed from available public sources
 74,Charleston,South Carolina,SC,Charleston County,63,58,100,20,87,14678,0.805,15,19,refreshed from available public sources
 75,Philadelphia,Pennsylvania,PA,Philadelphia County,63,53,91,50,70,14205,0.749,19,12,refreshed from available public sources
-76,Orlando,Florida,FL,Orange County,63,61,100,16,87,14854,0.827,15,20,refreshed from available public sources
+76,Orlando,Florida,FL,Orange County,62,61,100,12,87,14854,0.827,15,21,refreshed from available public sources
 77,Charleston,West Virginia,WV,Kanawha County,62,55,93,29,87,14365,0.762,15,17,refreshed from available public sources
 78,Spokane,Washington,WA,Spokane County,62,68,80,8,100,15434,0.69,12,22,refreshed from available public sources
 79,Austin,Texas,TX,Travis County,62,72,100,0,87,15727,0.824,15,26,refreshed from available public sources
