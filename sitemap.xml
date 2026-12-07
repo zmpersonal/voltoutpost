@@ -30,9 +30,9 @@
 <url><loc>https://voltoutpost.com/cities/virginia-beach-va/</loc></url>
 <url><loc>https://voltoutpost.com/cities/charlotte-nc/</loc></url>
 <url><loc>https://voltoutpost.com/cities/toledo-oh/</loc></url>
-<url><loc>https://voltoutpost.com/cities/fort-wayne-in/</loc></url>
 <url><loc>https://voltoutpost.com/cities/fort-worth-tx/</loc></url>
 <url><loc>https://voltoutpost.com/cities/arlington-tx/</loc></url>
+<url><loc>https://voltoutpost.com/cities/fort-wayne-in/</loc></url>
 <url><loc>https://voltoutpost.com/cities/cleveland-oh/</loc></url>
 <url><loc>https://voltoutpost.com/cities/atlanta-ga/</loc></url>
 <url><loc>https://voltoutpost.com/cities/columbus-oh/</loc></url>
@@ -41,6 +41,7 @@
 <url><loc>https://voltoutpost.com/cities/colorado-springs-co/</loc></url>
 <url><loc>https://voltoutpost.com/cities/dallas-tx/</loc></url>
 <url><loc>https://voltoutpost.com/cities/knoxville-tn/</loc></url>
+<url><loc>https://voltoutpost.com/cities/lexington-ky/</loc></url>
 <url><loc>https://voltoutpost.com/cities/des-moines-ia/</loc></url>
 <url><loc>https://voltoutpost.com/cities/billings-mt/</loc></url>
 <url><loc>https://voltoutpost.com/cities/laredo-tx/</loc></url>
@@ -54,16 +55,15 @@
 <url><loc>https://voltoutpost.com/cities/durham-nc/</loc></url>
 <url><loc>https://voltoutpost.com/cities/pittsburgh-pa/</loc></url>
 <url><loc>https://voltoutpost.com/cities/seattle-wa/</loc></url>
-<url><loc>https://voltoutpost.com/cities/lexington-ky/</loc></url>
 <url><loc>https://voltoutpost.com/cities/little-rock-ar/</loc></url>
 <url><loc>https://voltoutpost.com/cities/greensboro-nc/</loc></url>
 <url><loc>https://voltoutpost.com/cities/detroit-mi/</loc></url>
 <url><loc>https://voltoutpost.com/cities/fresno-ca/</loc></url>
 <url><loc>https://voltoutpost.com/cities/stockton-ca/</loc></url>
+<url><loc>https://voltoutpost.com/cities/milwaukee-wi/</loc></url>
 <url><loc>https://voltoutpost.com/cities/louisville-ky/</loc></url>
 <url><loc>https://voltoutpost.com/cities/nashville-tn/</loc></url>
 <url><loc>https://voltoutpost.com/cities/chicago-il/</loc></url>
-<url><loc>https://voltoutpost.com/cities/milwaukee-wi/</loc></url>
 <url><loc>https://voltoutpost.com/cities/wilmington-de/</loc></url>
 <url><loc>https://voltoutpost.com/cities/sacramento-ca/</loc></url>
 <url><loc>https://voltoutpost.com/cities/oakland-ca/</loc></url>
@@ -130,6 +130,7 @@
 <url><loc>https://voltoutpost.com/states/georgia/</loc></url>
 <url><loc>https://voltoutpost.com/states/south-dakota/</loc></url>
 <url><loc>https://voltoutpost.com/states/tennessee/</loc></url>
+<url><loc>https://voltoutpost.com/states/kentucky/</loc></url>
 <url><loc>https://voltoutpost.com/states/iowa/</loc></url>
 <url><loc>https://voltoutpost.com/states/montana/</loc></url>
 <url><loc>https://voltoutpost.com/states/wisconsin/</loc></url>
@@ -138,7 +139,6 @@
 <url><loc>https://voltoutpost.com/states/district-of-columbia/</loc></url>
 <url><loc>https://voltoutpost.com/states/pennsylvania/</loc></url>
 <url><loc>https://voltoutpost.com/states/washington/</loc></url>
-<url><loc>https://voltoutpost.com/states/kentucky/</loc></url>
 <url><loc>https://voltoutpost.com/states/arkansas/</loc></url>
 <url><loc>https://voltoutpost.com/states/michigan/</loc></url>
 <url><loc>https://voltoutpost.com/states/california/</loc></url>

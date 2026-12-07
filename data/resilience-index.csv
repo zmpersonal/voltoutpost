@@ -23,9 +23,9 @@ rank,city,state,state_abbr,county,score,solar_score,seasonal_score,hazard_resili
 22,Virginia Beach,Virginia,VA,Virginia Beach City,73,56,95,62,91,14515,0.773,14,9,refreshed from available public sources
 23,Charlotte,North Carolina,NC,Mecklenburg County,73,58,97,58,91,14677,0.786,14,10,refreshed from available public sources
 24,Toledo,Ohio,OH,Lucas County,73,50,88,83,83,14035,0.736,16,4,refreshed from available public sources
-25,Fort Wayne,Indiana,IN,Allen County,72,60,89,62,87,14792,0.741,15,9,refreshed from available public sources
-26,Fort Worth,Texas,TX,Tarrant County,72,67,100,45,87,15376,0.805,15,13,refreshed from available public sources
-27,Arlington,Texas,TX,Tarrant County,72,67,100,45,87,15374,0.805,15,13,refreshed from available public sources
+25,Fort Worth,Texas,TX,Tarrant County,73,67,100,50,87,15376,0.805,15,12,refreshed from available public sources
+26,Arlington,Texas,TX,Tarrant County,73,67,100,50,87,15374,0.805,15,12,refreshed from available public sources
+27,Fort Wayne,Indiana,IN,Allen County,72,60,89,62,87,14792,0.741,15,9,refreshed from available public sources
 28,Cleveland,Ohio,OH,Cuyahoga County,72,51,89,79,83,14050,0.737,16,5,refreshed from available public sources
 29,Atlanta,Georgia,GA,Fulton County,71,60,100,50,87,14775,0.798,15,12,refreshed from available public sources
 30,Columbus,Ohio,OH,Franklin County,71,53,91,71,83,14204,0.749,16,7,refreshed from available public sources
@@ -34,29 +34,29 @@ rank,city,state,state_abbr,county,score,solar_score,seasonal_score,hazard_resili
 33,Colorado Springs,Colorado,CO,El Paso County,71,63,92,54,87,15017,0.758,15,11,refreshed from available public sources
 34,Dallas,Texas,TX,Dallas County,71,67,100,41,87,15378,0.805,15,14,refreshed from available public sources
 35,Knoxville,Tennessee,TN,Knox County,71,58,96,50,96,14604,0.78,13,12,refreshed from available public sources
-36,Des Moines,Iowa,IA,Polk County,70,59,88,54,91,14741,0.737,14,11,refreshed from available public sources
-37,Billings,Montana,MT,Yellowstone County,70,60,83,58,91,14822,0.704,14,10,refreshed from available public sources
-38,Laredo,Texas,TX,Webb County,70,68,100,37,87,15450,0.826,15,15,refreshed from available public sources
-39,Madison,Wisconsin,WI,Dane County,70,57,86,71,74,14593,0.725,18,7,refreshed from available public sources
-40,Richmond,Virginia,VA,Richmond City,70,56,94,54,91,14446,0.768,14,11,refreshed from available public sources
-41,Birmingham,Alabama,AL,Jefferson County,70,68,100,37,83,15452,0.799,16,15,refreshed from available public sources
-42,Jackson,Mississippi,MS,Hinds County,70,67,100,33,91,15330,0.809,14,16,refreshed from available public sources
-43,Washington,District of Columbia,DC,District of Columbia,70,54,92,75,70,14309,0.757,19,6,refreshed from available public sources
-44,Savannah,Georgia,GA,Chatham County,70,58,100,50,87,14608,0.81,15,12,refreshed from available public sources
-45,Raleigh,North Carolina,NC,Wake County,70,58,97,50,91,14622,0.781,14,12,refreshed from available public sources
-46,Durham,North Carolina,NC,Durham County,70,58,96,50,91,14601,0.78,14,12,refreshed from available public sources
-47,Pittsburgh,Pennsylvania,PA,Allegheny County,70,52,90,79,70,14156,0.745,19,5,refreshed from available public sources
-48,Seattle,Washington,WA,King County,69,68,80,37,100,15439,0.69,12,15,refreshed from available public sources
-49,Lexington,Kentucky,KY,Fayette County,69,55,94,50,96,14396,0.764,13,12,refreshed from available public sources
+36,Lexington,Kentucky,KY,Fayette County,71,55,94,54,96,14396,0.764,13,11,refreshed from available public sources
+37,Des Moines,Iowa,IA,Polk County,70,59,88,54,91,14741,0.737,14,11,refreshed from available public sources
+38,Billings,Montana,MT,Yellowstone County,70,60,83,58,91,14822,0.704,14,10,refreshed from available public sources
+39,Laredo,Texas,TX,Webb County,70,68,100,37,87,15450,0.826,15,15,refreshed from available public sources
+40,Madison,Wisconsin,WI,Dane County,70,57,86,71,74,14593,0.725,18,7,refreshed from available public sources
+41,Richmond,Virginia,VA,Richmond City,70,56,94,54,91,14446,0.768,14,11,refreshed from available public sources
+42,Birmingham,Alabama,AL,Jefferson County,70,68,100,37,83,15452,0.799,16,15,refreshed from available public sources
+43,Jackson,Mississippi,MS,Hinds County,70,67,100,33,91,15330,0.809,14,16,refreshed from available public sources
+44,Washington,District of Columbia,DC,District of Columbia,70,54,92,75,70,14309,0.757,19,6,refreshed from available public sources
+45,Savannah,Georgia,GA,Chatham County,70,58,100,50,87,14608,0.81,15,12,refreshed from available public sources
+46,Raleigh,North Carolina,NC,Wake County,70,58,97,50,91,14622,0.781,14,12,refreshed from available public sources
+47,Durham,North Carolina,NC,Durham County,70,58,96,50,91,14601,0.78,14,12,refreshed from available public sources
+48,Pittsburgh,Pennsylvania,PA,Allegheny County,70,52,90,79,70,14156,0.745,19,5,refreshed from available public sources
+49,Seattle,Washington,WA,King County,70,68,80,41,100,15439,0.69,12,14,refreshed from available public sources
 50,Little Rock,Arkansas,AR,Pulaski County,69,68,98,24,96,15425,0.79,13,18,refreshed from available public sources
 51,Greensboro,North Carolina,NC,Guilford County,69,57,96,45,91,14593,0.779,14,13,refreshed from available public sources
 52,Detroit,Michigan,MI,Wayne County,69,50,87,79,70,13967,0.731,19,5,refreshed from available public sources
 53,Fresno,California,CA,Fresno County,69,94,95,58,13,17526,0.774,32,10,refreshed from available public sources
 54,Stockton,California,CA,San Joaquin County,69,93,94,62,13,17404,0.765,32,9,refreshed from available public sources
-55,Louisville,Kentucky,KY,Jefferson County,68,63,93,33,96,15075,0.763,13,16,refreshed from available public sources
-56,Nashville,Tennessee,TN,Davidson County,68,66,96,24,96,15284,0.779,13,18,refreshed from available public sources
-57,Chicago,Illinois,IL,Cook County,68,59,88,58,74,14712,0.734,18,10,refreshed from available public sources
-58,Milwaukee,Wisconsin,WI,Milwaukee County,68,57,86,62,74,14596,0.725,18,9,refreshed from available public sources
+55,Milwaukee,Wisconsin,WI,Milwaukee County,69,57,86,66,74,14596,0.725,18,8,refreshed from available public sources
+56,Louisville,Kentucky,KY,Jefferson County,68,63,93,33,96,15075,0.763,13,16,refreshed from available public sources
+57,Nashville,Tennessee,TN,Davidson County,68,66,96,24,96,15284,0.779,13,18,refreshed from available public sources
+58,Chicago,Illinois,IL,Cook County,68,59,88,58,74,14712,0.734,18,10,refreshed from available public sources
 59,Wilmington,Delaware,DE,New Castle County,68,53,91,66,74,14226,0.751,18,8,refreshed from available public sources
 60,Sacramento,California,CA,Sacramento County,68,92,93,58,13,17342,0.76,32,10,refreshed from available public sources
 61,Oakland,California,CA,Alameda County,68,93,94,58,13,17420,0.766,32,10,refreshed from available public sources
@@ -77,7 +77,7 @@ rank,city,state,state_abbr,county,score,solar_score,seasonal_score,hazard_resili
 76,Orlando,Florida,FL,Orange County,62,61,100,12,87,14854,0.827,15,21,refreshed from available public sources
 77,Charleston,West Virginia,WV,Kanawha County,62,55,93,29,87,14365,0.762,15,17,refreshed from available public sources
 78,Spokane,Washington,WA,Spokane County,62,68,80,8,100,15434,0.69,12,22,refreshed from available public sources
-79,Austin,Texas,TX,Travis County,62,72,100,0,87,15727,0.824,15,26,refreshed from available public sources
+79,Austin,Texas,TX,Travis County,62,72,100,0,87,15727,0.824,15,25,refreshed from available public sources
 80,Oklahoma City,Oklahoma,OK,Oklahoma County,62,67,97,0,96,15353,0.784,13,35,refreshed from available public sources
 81,St. Louis,Missouri,MO,St. Louis City,61,63,93,8,91,15037,0.76,14,22,refreshed from available public sources
 82,Baltimore,Maryland,MD,Baltimore City,61,53,92,41,70,14271,0.754,19,14,refreshed from available public sources
