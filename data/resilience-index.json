@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:02:47Z",
+  "generated_at": "2026-12-15T06:49:35Z",
   "method_version": "1.0",
   "cities": [
     {
@@ -923,10 +923,10 @@
       "lon": -97.3308,
       "slug": "fort-worth-tx",
       "state_slug": "texas",
-      "score": 73,
+      "score": 72,
       "solar_score": 67,
       "seasonal_score": 100,
-      "hazard_resilience_score": 50,
+      "hazard_resilience_score": 45,
       "affordability_score": 87,
       "annual_solar_kwh_10kw": 15376,
       "monthly_solar_kwh_10kw": [
@@ -945,7 +945,7 @@
       ],
       "winter_to_average_ratio": 0.805,
       "electricity_rate_cents_kwh": 15,
-      "fema_disasters_20yr": 12,
+      "fema_disasters_20yr": 13,
       "data_status": "refreshed from available public sources",
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
@@ -961,10 +961,10 @@
       "lon": -97.1081,
       "slug": "arlington-tx",
       "state_slug": "texas",
-      "score": 73,
+      "score": 72,
       "solar_score": 67,
       "seasonal_score": 100,
-      "hazard_resilience_score": 50,
+      "hazard_resilience_score": 45,
       "affordability_score": 87,
       "annual_solar_kwh_10kw": 15374,
       "monthly_solar_kwh_10kw": [
@@ -983,7 +983,7 @@
       ],
       "winter_to_average_ratio": 0.805,
       "electricity_rate_cents_kwh": 15,
-      "fema_disasters_20yr": 12,
+      "fema_disasters_20yr": 13,
       "data_status": "refreshed from available public sources",
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
@@ -1333,44 +1333,6 @@
       "rank": 35
     },
     {
-      "city": "Lexington",
-      "state": "Kentucky",
-      "state_abbr": "KY",
-      "county": "Fayette County",
-      "lat": 38.0406,
-      "lon": -84.5037,
-      "slug": "lexington-ky",
-      "state_slug": "kentucky",
-      "score": 71,
-      "solar_score": 55,
-      "seasonal_score": 94,
-      "hazard_resilience_score": 54,
-      "affordability_score": 96,
-      "annual_solar_kwh_10kw": 14396,
-      "monthly_solar_kwh_10kw": [
-        917,
-        992,
-        1124,
-        1276,
-        1407,
-        1483,
-        1483,
-        1407,
-        1276,
-        1124,
-        992,
-        917
-      ],
-      "winter_to_average_ratio": 0.764,
-      "electricity_rate_cents_kwh": 13,
-      "fema_disasters_20yr": 11,
-      "data_status": "refreshed from available public sources",
-      "solar_source": "starter estimate",
-      "electricity_source": "starter estimate",
-      "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 36
-    },
-    {
       "city": "Des Moines",
       "state": "Iowa",
       "state_abbr": "IA",
@@ -1406,7 +1368,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 37
+      "rank": 36
     },
     {
       "city": "Billings",
@@ -1444,7 +1406,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 38
+      "rank": 37
     },
     {
       "city": "Laredo",
@@ -1482,7 +1444,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 39
+      "rank": 38
     },
     {
       "city": "Madison",
@@ -1520,7 +1482,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 40
+      "rank": 39
     },
     {
       "city": "Richmond",
@@ -1558,7 +1520,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 41
+      "rank": 40
     },
     {
       "city": "Birmingham",
@@ -1596,7 +1558,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 42
+      "rank": 41
     },
     {
       "city": "Jackson",
@@ -1634,7 +1596,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 43
+      "rank": 42
     },
     {
       "city": "Washington",
@@ -1672,7 +1634,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "starter estimate",
-      "rank": 44
+      "rank": 43
     },
     {
       "city": "Savannah",
@@ -1710,7 +1672,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 45
+      "rank": 44
     },
     {
       "city": "Raleigh",
@@ -1748,7 +1710,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 46
+      "rank": 45
     },
     {
       "city": "Durham",
@@ -1786,7 +1748,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 47
+      "rank": 46
     },
     {
       "city": "Pittsburgh",
@@ -1824,6 +1786,44 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
+      "rank": 47
+    },
+    {
+      "city": "Lexington",
+      "state": "Kentucky",
+      "state_abbr": "KY",
+      "county": "Fayette County",
+      "lat": 38.0406,
+      "lon": -84.5037,
+      "slug": "lexington-ky",
+      "state_slug": "kentucky",
+      "score": 69,
+      "solar_score": 55,
+      "seasonal_score": 94,
+      "hazard_resilience_score": 50,
+      "affordability_score": 96,
+      "annual_solar_kwh_10kw": 14396,
+      "monthly_solar_kwh_10kw": [
+        917,
+        992,
+        1124,
+        1276,
+        1407,
+        1483,
+        1483,
+        1407,
+        1276,
+        1124,
+        992,
+        917
+      ],
+      "winter_to_average_ratio": 0.764,
+      "electricity_rate_cents_kwh": 13,
+      "fema_disasters_20yr": 12,
+      "data_status": "refreshed from available public sources",
+      "solar_source": "starter estimate",
+      "electricity_source": "starter estimate",
+      "hazard_source": "OpenFEMA declarations since 2006",
       "rank": 48
     },
     {
@@ -1835,10 +1835,10 @@
       "lon": -122.3321,
       "slug": "seattle-wa",
       "state_slug": "washington",
-      "score": 70,
+      "score": 69,
       "solar_score": 68,
       "seasonal_score": 80,
-      "hazard_resilience_score": 41,
+      "hazard_resilience_score": 37,
       "affordability_score": 100,
       "annual_solar_kwh_10kw": 15439,
       "monthly_solar_kwh_10kw": [
@@ -1857,7 +1857,7 @@
       ],
       "winter_to_average_ratio": 0.69,
       "electricity_rate_cents_kwh": 12,
-      "fema_disasters_20yr": 14,
+      "fema_disasters_20yr": 15,
       "data_status": "refreshed from available public sources",
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
@@ -2063,10 +2063,10 @@
       "lon": -87.9065,
       "slug": "milwaukee-wi",
       "state_slug": "wisconsin",
-      "score": 69,
+      "score": 68,
       "solar_score": 57,
       "seasonal_score": 86,
-      "hazard_resilience_score": 66,
+      "hazard_resilience_score": 62,
       "affordability_score": 74,
       "annual_solar_kwh_10kw": 14596,
       "monthly_solar_kwh_10kw": [
@@ -2085,7 +2085,7 @@
       ],
       "winter_to_average_ratio": 0.725,
       "electricity_rate_cents_kwh": 18,
-      "fema_disasters_20yr": 8,
+      "fema_disasters_20yr": 9,
       "data_status": "refreshed from available public sources",
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
@@ -2929,44 +2929,6 @@
       "rank": 77
     },
     {
-      "city": "Spokane",
-      "state": "Washington",
-      "state_abbr": "WA",
-      "county": "Spokane County",
-      "lat": 47.6588,
-      "lon": -117.426,
-      "slug": "spokane-wa",
-      "state_slug": "washington",
-      "score": 62,
-      "solar_score": 68,
-      "seasonal_score": 80,
-      "hazard_resilience_score": 8,
-      "affordability_score": 100,
-      "annual_solar_kwh_10kw": 15434,
-      "monthly_solar_kwh_10kw": [
-        887,
-        994,
-        1179,
-        1393,
-        1578,
-        1685,
-        1685,
-        1578,
-        1393,
-        1179,
-        994,
-        887
-      ],
-      "winter_to_average_ratio": 0.69,
-      "electricity_rate_cents_kwh": 12,
-      "fema_disasters_20yr": 22,
-      "data_status": "refreshed from available public sources",
-      "solar_source": "starter estimate",
-      "electricity_source": "starter estimate",
-      "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 78
-    },
-    {
       "city": "Austin",
       "state": "Texas",
       "state_abbr": "TX",
@@ -2997,12 +2959,12 @@
       ],
       "winter_to_average_ratio": 0.824,
       "electricity_rate_cents_kwh": 15,
-      "fema_disasters_20yr": 25,
+      "fema_disasters_20yr": 26,
       "data_status": "refreshed from available public sources",
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 79
+      "rank": 78
     },
     {
       "city": "Oklahoma City",
@@ -3036,6 +2998,44 @@
       "winter_to_average_ratio": 0.784,
       "electricity_rate_cents_kwh": 13,
       "fema_disasters_20yr": 35,
+      "data_status": "refreshed from available public sources",
+      "solar_source": "starter estimate",
+      "electricity_source": "starter estimate",
+      "hazard_source": "OpenFEMA declarations since 2006",
+      "rank": 79
+    },
+    {
+      "city": "Spokane",
+      "state": "Washington",
+      "state_abbr": "WA",
+      "county": "Spokane County",
+      "lat": 47.6588,
+      "lon": -117.426,
+      "slug": "spokane-wa",
+      "state_slug": "washington",
+      "score": 61,
+      "solar_score": 68,
+      "seasonal_score": 80,
+      "hazard_resilience_score": 3,
+      "affordability_score": 100,
+      "annual_solar_kwh_10kw": 15434,
+      "monthly_solar_kwh_10kw": [
+        887,
+        994,
+        1179,
+        1393,
+        1578,
+        1685,
+        1685,
+        1578,
+        1393,
+        1179,
+        994,
+        887
+      ],
+      "winter_to_average_ratio": 0.69,
+      "electricity_rate_cents_kwh": 12,
+      "fema_disasters_20yr": 23,
       "data_status": "refreshed from available public sources",
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
@@ -3195,6 +3195,44 @@
       "rank": 84
     },
     {
+      "city": "Anchorage",
+      "state": "Alaska",
+      "state_abbr": "AK",
+      "county": "Anchorage Municipality",
+      "lat": 61.2181,
+      "lon": -149.9003,
+      "slug": "anchorage-ak",
+      "state_slug": "alaska",
+      "score": 60,
+      "solar_score": 51,
+      "seasonal_score": 61,
+      "hazard_resilience_score": 83,
+      "affordability_score": 48,
+      "annual_solar_kwh_10kw": 14078,
+      "monthly_solar_kwh_10kw": [
+        686,
+        817,
+        1043,
+        1304,
+        1530,
+        1660,
+        1660,
+        1530,
+        1304,
+        1043,
+        817,
+        686
+      ],
+      "winter_to_average_ratio": 0.585,
+      "electricity_rate_cents_kwh": 24,
+      "fema_disasters_20yr": 4,
+      "data_status": "refreshed from available public sources",
+      "solar_source": "starter estimate",
+      "electricity_source": "starter estimate",
+      "hazard_source": "OpenFEMA declarations since 2006",
+      "rank": 85
+    },
+    {
       "city": "Jacksonville",
       "state": "Florida",
       "state_abbr": "FL",
@@ -3230,7 +3268,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 85
+      "rank": 86
     },
     {
       "city": "Tampa",
@@ -3268,7 +3306,7 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 86
+      "rank": 87
     },
     {
       "city": "St. Petersburg",
@@ -3306,44 +3344,6 @@
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
       "hazard_source": "OpenFEMA declarations since 2006",
-      "rank": 87
-    },
-    {
-      "city": "Manchester",
-      "state": "New Hampshire",
-      "state_abbr": "NH",
-      "county": "Hillsborough County",
-      "lat": 42.9956,
-      "lon": -71.4548,
-      "slug": "manchester-nh",
-      "state_slug": "new-hampshire",
-      "score": 59,
-      "solar_score": 49,
-      "seasonal_score": 87,
-      "hazard_resilience_score": 66,
-      "affordability_score": 39,
-      "annual_solar_kwh_10kw": 13900,
-      "monthly_solar_kwh_10kw": [
-        841,
-        926,
-        1073,
-        1244,
-        1391,
-        1476,
-        1476,
-        1391,
-        1244,
-        1073,
-        926,
-        841
-      ],
-      "winter_to_average_ratio": 0.726,
-      "electricity_rate_cents_kwh": 26,
-      "fema_disasters_20yr": 8,
-      "data_status": "refreshed from available public sources",
-      "solar_source": "starter estimate",
-      "electricity_source": "starter estimate",
-      "hazard_source": "starter estimate",
       "rank": 88
     },
     {
@@ -3803,82 +3803,6 @@
       "rank": 100
     },
     {
-      "city": "Providence",
-      "state": "Rhode Island",
-      "state_abbr": "RI",
-      "county": "Providence County",
-      "lat": 41.824,
-      "lon": -71.4128,
-      "slug": "providence-ri",
-      "state_slug": "rhode-island",
-      "score": 56,
-      "solar_score": 50,
-      "seasonal_score": 88,
-      "hazard_resilience_score": 66,
-      "affordability_score": 22,
-      "annual_solar_kwh_10kw": 14018,
-      "monthly_solar_kwh_10kw": [
-        858,
-        941,
-        1085,
-        1251,
-        1395,
-        1478,
-        1478,
-        1395,
-        1251,
-        1085,
-        941,
-        858
-      ],
-      "winter_to_average_ratio": 0.735,
-      "electricity_rate_cents_kwh": 30,
-      "fema_disasters_20yr": 8,
-      "data_status": "refreshed from available public sources",
-      "solar_source": "starter estimate",
-      "electricity_source": "starter estimate",
-      "hazard_source": "starter estimate",
-      "rank": 101
-    },
-    {
-      "city": "Anchorage",
-      "state": "Alaska",
-      "state_abbr": "AK",
-      "county": "Anchorage Municipality",
-      "lat": 61.2181,
-      "lon": -149.9003,
-      "slug": "anchorage-ak",
-      "state_slug": "alaska",
-      "score": 55,
-      "solar_score": 51,
-      "seasonal_score": 61,
-      "hazard_resilience_score": 62,
-      "affordability_score": 48,
-      "annual_solar_kwh_10kw": 14078,
-      "monthly_solar_kwh_10kw": [
-        686,
-        817,
-        1043,
-        1304,
-        1530,
-        1660,
-        1660,
-        1530,
-        1304,
-        1043,
-        817,
-        686
-      ],
-      "winter_to_average_ratio": 0.585,
-      "electricity_rate_cents_kwh": 24,
-      "fema_disasters_20yr": 9,
-      "data_status": "refreshed from available public sources",
-      "solar_source": "starter estimate",
-      "electricity_source": "starter estimate",
-      "hazard_source": "starter estimate",
-      "rank": 102
-    },
-    {
       "city": "Portland",
       "state": "Maine",
       "state_abbr": "ME",
@@ -3910,6 +3834,82 @@
       "winter_to_average_ratio": 0.721,
       "electricity_rate_cents_kwh": 25,
       "fema_disasters_20yr": 13,
+      "data_status": "refreshed from available public sources",
+      "solar_source": "starter estimate",
+      "electricity_source": "starter estimate",
+      "hazard_source": "OpenFEMA declarations since 2006",
+      "rank": 101
+    },
+    {
+      "city": "Manchester",
+      "state": "New Hampshire",
+      "state_abbr": "NH",
+      "county": "Hillsborough County",
+      "lat": 42.9956,
+      "lon": -71.4548,
+      "slug": "manchester-nh",
+      "state_slug": "new-hampshire",
+      "score": 51,
+      "solar_score": 49,
+      "seasonal_score": 87,
+      "hazard_resilience_score": 37,
+      "affordability_score": 39,
+      "annual_solar_kwh_10kw": 13900,
+      "monthly_solar_kwh_10kw": [
+        841,
+        926,
+        1073,
+        1244,
+        1391,
+        1476,
+        1476,
+        1391,
+        1244,
+        1073,
+        926,
+        841
+      ],
+      "winter_to_average_ratio": 0.726,
+      "electricity_rate_cents_kwh": 26,
+      "fema_disasters_20yr": 15,
+      "data_status": "refreshed from available public sources",
+      "solar_source": "starter estimate",
+      "electricity_source": "starter estimate",
+      "hazard_source": "OpenFEMA declarations since 2006",
+      "rank": 102
+    },
+    {
+      "city": "Providence",
+      "state": "Rhode Island",
+      "state_abbr": "RI",
+      "county": "Providence County",
+      "lat": 41.824,
+      "lon": -71.4128,
+      "slug": "providence-ri",
+      "state_slug": "rhode-island",
+      "score": 50,
+      "solar_score": 50,
+      "seasonal_score": 88,
+      "hazard_resilience_score": 41,
+      "affordability_score": 22,
+      "annual_solar_kwh_10kw": 14018,
+      "monthly_solar_kwh_10kw": [
+        858,
+        941,
+        1085,
+        1251,
+        1395,
+        1478,
+        1478,
+        1395,
+        1251,
+        1085,
+        941,
+        858
+      ],
+      "winter_to_average_ratio": 0.735,
+      "electricity_rate_cents_kwh": 30,
+      "fema_disasters_20yr": 14,
       "data_status": "refreshed from available public sources",
       "solar_source": "starter estimate",
       "electricity_source": "starter estimate",
